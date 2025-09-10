@@ -1,0 +1,4 @@
+*.sql
+*.db
+.env
+__pycache__/
