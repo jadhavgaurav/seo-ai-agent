@@ -1,3 +1,5 @@
+# tasks.py
+
 import os
 import openai
 from .celery_config import celery_app
@@ -42,7 +44,7 @@ def generate_outline_task(self, project_id: int, keyword: str):
         print("Sending data to AI via LangChain for outline generation...")
 
         # --- a. Define the LLM ---
-        llm = ChatOpenAI(model="gpt-4o", temperature=0.7, api_key=OPENAI_API_KEY)
+        llm = ChatOpenAI(model="gpt-5-mini", temperature=0.7, api_key=OPENAI_API_KEY)
 
         # --- b. Create a Prompt Template ---
         prompt_template = ChatPromptTemplate.from_messages([
